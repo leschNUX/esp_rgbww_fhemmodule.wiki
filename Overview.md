@@ -1,4 +1,4 @@
-# Overview
+1. # Overview
 This is a heavily modified version of the FHEM module 32_LedController. The module can be added as an update repository to FHEM using this command:
 ```
 update add https://raw.githubusercontent.com/verybadsoldier/esp_rgbww_fhemmodule/develop/controls_ledcontroller.txt
